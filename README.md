@@ -16,3 +16,4 @@ GitHub achievements progress for @chenxuan-xie.
 - Heart On Your Sleeve / Open Sourcerer — disabled by GitHub
 - Arctic Code Vault / Mars 2020 — retired
 - Proxima badges — GitHub staff only
+- 2026-12-12 — bronze step 1/10: merged PR toward Pull Shark bronze; total merged PRs now 7 (target 16).
